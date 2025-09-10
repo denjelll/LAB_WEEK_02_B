@@ -1,6 +1,5 @@
 package com.example.lab_week_02_b
 
-import android.app.Activity
 import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
@@ -19,27 +18,25 @@ class ResultActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_result)
 
-        if (intent != null) {
-            val colorCode = intent.getStringExtra(COLOR_KEY)
-            val backgroundScreen =
-                findViewById<ConstraintLayout>(R.id.background_screen)
+        val colorCode = intent.getStringExtra(COLOR_KEY)
+        val backgroundScreen = findViewById<ConstraintLayout>(R.id.background_screen)
+        val resultMessage = findViewById<TextView>(R.id.color_code_result_message)
 
-            try {
-                backgroundScreen.setBackgroundColor(Color.parseColor("#$colorCode"))
+        try {
+            // coba set warna
+            backgroundScreen.setBackgroundColor(Color.parseColor("#$colorCode"))
 
-                val resultMessage =
-                    findViewById<TextView>(R.id.color_code_result_message)
-                resultMessage.text = getString(
-                    R.string.color_code_result_message,
-                    colorCode?.uppercase()
-                )
+            // tampilkan pesan
+            resultMessage.text = getString(
+                R.string.color_code_result_message,
+                colorCode?.uppercase()
+            )
 
-            } catch (_: IllegalArgumentException) {
-                val errorIntent = Intent()
-                errorIntent.putExtra(ERROR_KEY, true)
-                setResult(RESULT_OK, errorIntent)
-                finish()
-            }
+        } catch (_: IllegalArgumentException) {
+            val errorIntent = Intent()
+            errorIntent.putExtra(ERROR_KEY, true)
+            setResult(RESULT_OK, errorIntent)
+            finish()
         }
     }
 }
