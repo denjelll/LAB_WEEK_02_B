@@ -1,0 +1,4 @@
+- Link APK: https://drive.google.com/drive/folders/12ibOSRTCKjSte5pejyghYBNzPk1GUhe2?usp=drive_link
+- Link Screenshot: https://drive.google.com/drive/folders/1q1k0dAxp2jlWQvyqA-cSAE2qx1tbsB6x?usp=drive_link
+- Link WeeK 2 A: https://github.com/denjelll/LAB_WEEK_02_A
+- Link Week 2 C: https://github.com/denjelll/LAB_WEEK_02_C
