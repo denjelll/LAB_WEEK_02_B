@@ -1,6 +1,5 @@
 package com.example.lab_week_02_b
 
-import android.graphics.Color
 import android.os.Bundle
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
