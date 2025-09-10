@@ -34,10 +34,10 @@ class ResultActivity : AppCompatActivity() {
                     colorCode?.uppercase()
                 )
 
-            } catch (ex: IllegalArgumentException) {
+            } catch (_: IllegalArgumentException) {
                 val errorIntent = Intent()
                 errorIntent.putExtra(ERROR_KEY, true)
-                setResult(Activity.RESULT_OK, errorIntent)
+                setResult(RESULT_OK, errorIntent)
                 finish()
             }
         }
