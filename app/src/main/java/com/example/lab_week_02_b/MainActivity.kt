@@ -27,9 +27,9 @@ class MainActivity : AppCompatActivity() {
                         .show()
                 }
                 else{
-                    val ResultIntent = Intent(this, ResultActivity::class.java)
-                    ResultIntent.putExtra(COLOR_KEY, colorCode)
-                    startActivity(ResultIntent)
+                    val resultIntent = Intent(this, ResultActivity::class.java)
+                    resultIntent.putExtra(COLOR_KEY, colorCode)
+                    startActivity(resultIntent)
                 }
             }
             else{
