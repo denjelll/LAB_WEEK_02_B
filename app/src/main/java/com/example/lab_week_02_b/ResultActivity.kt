@@ -6,6 +6,7 @@ import android.os.Bundle
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.constraintlayout.widget.ConstraintLayout
+import androidx.core.graphics.toColorInt
 
 class ResultActivity : AppCompatActivity() {
 
@@ -24,7 +25,7 @@ class ResultActivity : AppCompatActivity() {
 
         try {
             // coba set warna
-            backgroundScreen.setBackgroundColor(Color.parseColor("#$colorCode"))
+            backgroundScreen.setBackgroundColor("#$colorCode".toColorInt())
 
             // tampilkan pesan
             resultMessage.text = getString(
